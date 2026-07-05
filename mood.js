@@ -1,5 +1,6 @@
 const buttons = document.querySelectorAll("button");
-const text = document.querySelector(".textbox");
+const text = document.querySelector(".textbox p");
+
 
 buttons.forEach((item) => {
 
@@ -8,8 +9,8 @@ buttons.forEach((item) => {
       item.classList.remove("selected");
     });
     e.currentTarget.classList.add("selected");
-  
-    text.textContent = `You Selected: ${e.currentTarget.textContent}`;
+    const mood= e.currentTarget.textContent ;
+    text.textContent = `You Selected: ${mood}`;
   });
 
 });

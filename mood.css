@@ -27,7 +27,14 @@ button {
   padding: 1em;
   font: 500 2rem "Space Grotesk", sans-serif;
   border-radius: 10px;
+  transition: all .25s ease;
 }
+
+button:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
 img {
   height: 200px;
 }
